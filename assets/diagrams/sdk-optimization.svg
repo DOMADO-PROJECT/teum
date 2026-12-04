@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="784" viewBox="0 0 1280 784" role="img" aria-labelledby="sdk-title sdk-desc" xml:lang="ko">
+  <title id="sdk-title">teum. 과거 AI 실험 — 큰 표본에서 품질 미달로 채택 철회</title>
+  <desc id="sdk-desc">채택 철회한 과거 실험입니다. 제한된 자체 7사례는 통과했지만 큰 고정 표본에서 핵심 위험 일부를 놓쳤습니다. 아래 수치는 당시 기록이며 최신 로컬 개선안이나 현재 운영 성능이 아닙니다. 2026-11-07 실제 제품 Responses 경로에서 같은 자체 품질 대조7사례를 기준/최종 각1회 실행한 합계입니다. API 요청29→10회, 총토큰185,226→62,413개, AI 검토 시간302.418→201.854초, 보수 추정 비용USD0.638025→0.2749525입니다. 각각65.5%,66.3%,33.3%,56.9% 감소했고 선택한 품질 기준은 두 버전 모두7/7입니다. 일반 탐지율이나 전체 서비스 소요 시간의 보장이 아니며 큰 표본의 속도 향상을 주장하지 않습니다. 회색은 각 지표의 기준100, 파란색은 최종 남은 비율이며 감소율 숫자는 줄어든 비율입니다. 비용은 캐시 할인 없는 보수 추정이며 청구액이 아닙니다. 숫자는 고정하고 막대만 약2.2초 안에 최종 비율로 줄어든 뒤7초 유지합니다. 중간 길이는 관측치가 아니며 모션 감소 설정에서는 최종값을 정적으로 표시합니다. 기존 개발용 SDK r1~r15 그래프는 sdk-r1-r15.svg에 보존했습니다.</desc>
+  <metadata id="sdk-data">{&quot;measured_on&quot;:&quot;2026-11-07&quot;,&quot;source&quot;:&quot;docs/verification/ai-mvp-20261107.json&quot;,&quot;scope&quot;:&quot;product-responses&quot;,&quot;aggregation&quot;:&quot;sum of the same seven authored quality cases, one run per version&quot;,&quot;baseline_quality&quot;:&quot;7/7&quot;,&quot;final_quality&quot;:&quot;7/7&quot;,&quot;bar_scale&quot;:&quot;baseline=100, zero origin&quot;,&quot;large_sample_speedup_claimed&quot;:false,&quot;metrics&quot;:[{&quot;id&quot;:&quot;requests&quot;,&quot;label&quot;:&quot;API 요청&quot;,&quot;baseline&quot;:29,&quot;final&quot;:10,&quot;reduction_percent&quot;:65.51724137931035},{&quot;id&quot;:&quot;total_tokens&quot;,&quot;label&quot;:&quot;총토큰&quot;,&quot;baseline&quot;:185226,&quot;final&quot;:62413,&quot;reduction_percent&quot;:66.30440650880546},{&quot;id&quot;:&quot;elapsed_ms&quot;,&quot;label&quot;:&quot;AI 검토 시간&quot;,&quot;baseline&quot;:302418,&quot;final&quot;:201854,&quot;reduction_percent&quot;:33.253311641502826},{&quot;id&quot;:&quot;conservative_usd&quot;,&quot;label&quot;:&quot;보수 추정 비용 · USD&quot;,&quot;baseline&quot;:0.638025,&quot;final&quot;:0.2749525,&quot;reduction_percent&quot;:56.905685513890525}],&quot;sdk_detection_equivalence&quot;:&quot;NOT_ESTABLISHED&quot;,&quot;optimization_adoption&quot;:&quot;WITHDRAWN_PENDING_REVALIDATION&quot;}</metadata>
+  <style>
+    text{font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;fill:#191f28}
+    .muted{fill:#566270}.blue{fill:#1d65d1}.numeric{font-variant-numeric:tabular-nums}
+    .baseline{fill:#8b95a1}.final{fill:#1d65d1}
+    .metric{font-size:24px;font-weight:650}.values{font-size:20px;fill:#566270}
+    .result-value{fill:#333d4b;font-weight:550}.reduction{font-size:34px;font-weight:650;fill:#1d65d1;text-anchor:end}
+    .label{font-size:16px;fill:#566270}.note{font-size:15.5px;fill:#566270}
+    .guide{fill:none;stroke:#e5e8eb;stroke-width:1;stroke-dasharray:3 6}.zero{stroke:#8b95a1;stroke-width:1}
+    .divider{stroke:#eef1f5;stroke-width:1}
+    .mobile .metric{font-size:30px}.mobile .values{font-size:24px}.mobile .reduction{font-size:36px}
+    .mobile .label{font-size:20px}.mobile .note{font-size:20px}
+    @media(prefers-reduced-motion:no-preference){
+      .final-bar{transform-box:fill-box;transform-origin:left center;animation:sdk-bar 9.82s cubic-bezier(.22,1,.36,1) infinite both,sdk-cycle 9.82s linear infinite both;animation-delay:var(--delay)}
+    }
+    /* 마지막 막대 완성(2.22초)부터 첫 페이드(9.22초)까지 7초 유지한다. */
+    @keyframes sdk-bar{0%,3.66598778%{transform:scaleX(var(--start-scale))}20.77393075%,100%{transform:scaleX(1)}}
+    @keyframes sdk-cycle{0%,97.55600815%,100%{opacity:0}3.66598778%,93.89002037%{opacity:1}}
+  </style>
+  <rect x="1" y="1" width="1278" height="782" rx="10" fill="#fff" stroke="#e5e8eb"/>
+  <text x="40" y="56" font-size="32" font-weight="750" letter-spacing="-1.2">teum.</text>
+  <text x="150" y="54" class="blue" font-size="16" font-weight="650" letter-spacing="1.2">과거 AI 실험 · 채택 철회</text>
+  <text x="1240" y="54" class="muted" font-size="16" text-anchor="end">2026-11-07 · 당시 기록</text>
+  <path d="M40 80H1240" stroke="#e5e8eb"/>
+  <text x="40" y="126" class="muted" font-size="17">제한된 7사례 · 당시 측정</text>
+  <rect x="440" y="116" width="10" height="10" class="baseline"/>
+  <text x="460" y="126" class="label">개선 전 제품</text>
+  <rect x="620" y="116" width="10" height="10" class="final"/>
+  <text x="640" y="126" class="label">당시 변경본</text>
+  <text x="1240" y="126" class="label" text-anchor="end">제한된 7사례만 7/7 · 각 1회</text>
+  <text x="40" y="178" class="label">지표</text>
+  <text x="440" y="178" class="label">기준 대비 비율 (%)</text>
+  <text x="1240" y="178" class="label" text-anchor="end">감소율</text>
+  <path d="M40 198H1240" stroke="#e5e8eb"/>
+  <path d="M440 222V638" class="zero"/>
+  <path d="M720 222V638M1000 222V638" class="guide"/>
+
+  <g data-metric="requests">
+  <text x="40" y="252" class="metric">API 요청</text>
+    <text x="40" y="284" class="values numeric"><tspan>29회</tspan><tspan> → </tspan><tspan class="result-value">10회</tspan></text>
+  <text x="1240" y="271" class="reduction numeric">65.5%</text>
+    <rect x="440" y="238" width="560" height="14" class="baseline" data-series="baseline"/>
+    <rect x="440" y="272" width="193.103448" height="14" class="final final-bar" style="--start-scale:2.900000000000;--delay:0s" data-series="final"/>
+  </g>
+  <path d="M40 322H1240" class="divider"/>
+
+  <g data-metric="total_tokens">
+  <text x="40" y="364" class="metric">총토큰</text>
+    <text x="40" y="396" class="values numeric"><tspan>185,226개</tspan><tspan> → </tspan><tspan class="result-value">62,413개</tspan></text>
+  <text x="1240" y="383" class="reduction numeric">66.3%</text>
+    <rect x="440" y="350" width="560" height="14" class="baseline" data-series="baseline"/>
+    <rect x="440" y="384" width="188.695324" height="14" class="final final-bar" style="--start-scale:2.967747103969;--delay:0.06s" data-series="final"/>
+  </g>
+  <path d="M40 434H1240" class="divider"/>
+
+  <g data-metric="elapsed_ms">
+  <text x="40" y="476" class="metric">AI 검토 시간</text>
+    <text x="40" y="508" class="values numeric"><tspan>302.4초</tspan><tspan> → </tspan><tspan class="result-value">201.9초</tspan></text>
+  <text x="1240" y="495" class="reduction numeric">33.3%</text>
+    <rect x="440" y="462" width="560" height="14" class="baseline" data-series="baseline"/>
+    <rect x="440" y="496" width="373.781455" height="14" class="final final-bar" style="--start-scale:1.498201670514;--delay:0.12s" data-series="final"/>
+  </g>
+  <path d="M40 546H1240" class="divider"/>
+
+  <g data-metric="conservative_usd">
+  <text x="40" y="588" class="metric">보수 추정 비용 · USD</text>
+    <text x="40" y="620" class="values numeric"><tspan>$0.6380</tspan><tspan> → </tspan><tspan class="result-value">$0.2750</tspan></text>
+  <text x="1240" y="607" class="reduction numeric">56.9%</text>
+    <rect x="440" y="574" width="560" height="14" class="baseline" data-series="baseline"/>
+    <rect x="440" y="608" width="241.328161" height="14" class="final final-bar" style="--start-scale:2.320491721297;--delay:0.18s" data-series="final"/>
+  </g>
+  <text x="440" y="662" class="label numeric" text-anchor="middle">0</text>
+  <text x="720" y="662" class="label numeric" text-anchor="middle">50</text>
+  <text x="1000" y="662" class="label numeric" text-anchor="middle">100</text>
+  <path d="M40 690H1240" stroke="#e5e8eb"/>
+  <text x="40" y="724" class="note">기준: 개선 전 제품 · 동일 7사례 각 1회 · 일반 탐지율이나 전체 서비스 시간 보장 아님</text>
+  <text x="40" y="752" class="note">큰 표본에서 핵심 위험 누락 · 최종 품질 미달로 채택 철회</text>
+</svg>

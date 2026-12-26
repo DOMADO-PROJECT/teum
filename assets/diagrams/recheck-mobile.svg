@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="1034" viewBox="0 0 400 1034" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">13건 가운데 10건만 같은 조건에서 사라졌습니다</title>
+  <desc id="desc">샘플 주문 서비스를 고친 뒤 다시 점검해, 지난번에 찾은 13건을 비교했습니다. 동적 SQL 문자열, JWT 고정 서명 키, 쿠키 Secure 설정, 동적 HTML 삽입, TLS 인증서 검증 해제, 요청 값의 리다이렉트, 요청 값의 파일 경로, 일반 난수, JWT 서명 없는 알고리즘, 안전하지 않은 YAML 읽기 10건은 같은 규칙으로 그 파일을 끝까지 다시 읽었는데 나오지 않았습니다. 나머지 3건은 비교할 수 없는 것으로 따로 셉니다. 비밀정보 할당 패턴은 이전 점검이 키를 하나씩 구분하지 않았고, 의존성 취약점은 취약점 정보가 그사이 바뀔 수 있으며, SQL 문자열 입력 후보는 그 파일의 검사가 끝나지 않았습니다. 다시 발견된 것은 0건입니다.</desc>
+  <style>
+    text { font-family: "Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif; }
+    .m { font-family: Menlo,Consolas,"DejaVu Sans Mono",monospace; white-space: pre; }
+    .e { font-family: "Helvetica Neue",Arial,sans-serif; letter-spacing: .08em; }
+    .n { font-family: "Helvetica Neue",Arial,sans-serif; }
+    @media (prefers-reduced-motion: no-preference) {
+      .m0 { animation: m0 12s ease-in-out infinite; }
+      .m1 { animation: m1 12s ease-in-out infinite; }
+      .m2 { animation: m2 12s ease-in-out infinite; }
+      .why { animation: why 12s infinite; }
+      .ok { animation: why 12s infinite; }
+      .all { animation: all 12s infinite; }
+    }
+    @keyframes all { 0%, 20% { opacity: 1; } 23%, 100% { opacity: 0; } }
+    @keyframes m0 { 0%, 14% { transform: translate(0px, -164px); } 26%, 100% { transform: none; } }
+    @keyframes m1 { 0%, 11% { transform: translate(0px, -194px); } 23%, 100% { transform: none; } }
+    @keyframes m2 { 0%, 8% { transform: translate(0px, -224px); } 20%, 100% { transform: none; } }
+    @keyframes why { 0%, 27% { opacity: 0; } 32%, 100% { opacity: 1; } }
+  </style>
+  <rect width="400" height="1034" fill="#FFF"/>
+  <path transform="translate(20 17) scale(0.22)" fill="#191F28" d="M28 2H29Q32 2 32 6V37Q32 43 36 47L38 49Q42 53 42 59V94Q42 98 38 98H27C10 98 2 90 2 73V27C2 10 10 2 28 2ZM46 2H72C90 2 98 10 98 28V72C98 90 90 98 72 98H56Q52 98 52 94V58Q52 48 47 43L46 42Q42 38 42 32V6Q42 2 46 2Z"/><path transform="translate(51.22 37.03)" fill="#191F28" d="M8.7 -10.2L0.4 -10.2L0.4 -13.3L8.7 -13.3ZM6.3 -16.4L6.3 -4.2Q6.3 -3.8 6.4 -3.5Q6.6 -3.3 6.8 -3.2Q7.1 -3.1 7.4 -3Q7.9 -3 8.9 -3.1L8.9 0Q8 0.2 6.8 0.2Q5.4 0.2 4.3 -0.2Q3.3 -0.6 2.7 -1.5Q2.2 -2.4 2.2 -3.7L2.2 -16.4ZM15.9 0.3Q13.9 0.3 12.4 -0.6Q10.9 -1.4 10.1 -2.9Q9.2 -4.5 9.2 -6.6Q9.2 -8.6 10.1 -10.2Q10.9 -11.7 12.4 -12.6Q13.8 -13.4 15.8 -13.4Q17.7 -13.4 19.1 -12.6Q20.6 -11.9 21.4 -10.3Q22.2 -8.8 22.2 -6.7L22.2 -5.6L10.7 -5.6L10.7 -8L18.3 -8Q18.3 -8.7 18 -9.3Q17.7 -9.8 17.1 -10.1Q16.6 -10.4 15.9 -10.4Q15.2 -10.4 14.6 -10.1Q14 -9.8 13.7 -9.2Q13.3 -8.7 13.3 -8L13.3 -5.5Q13.3 -4.7 13.6 -4.1Q14 -3.4 14.6 -3.1Q15.2 -2.7 16 -2.7Q16.6 -2.7 17 -2.9Q17.5 -3.1 17.8 -3.3Q18.1 -3.6 18.3 -4L22.1 -4Q21.9 -2.7 21.1 -1.7Q20.3 -0.8 18.9 -0.3Q17.6 0.3 15.9 0.3ZM31.8 -13.3L35.9 -13.3L35.9 -0L32 -0L32 -2.4L31.8 -2.4Q31.4 -1.2 30.3 -0.5Q29.3 0.2 27.8 0.2Q26.4 0.2 25.4 -0.4Q24.4 -1.1 23.8 -2.2Q23.2 -3.3 23.2 -4.8L23.2 -13.3L27.4 -13.3L27.4 -5.6Q27.4 -4.9 27.6 -4.3Q27.9 -3.8 28.3 -3.5Q28.8 -3.2 29.5 -3.2Q30.1 -3.2 30.7 -3.5Q31.2 -3.8 31.5 -4.4Q31.8 -5 31.8 -5.7ZM37.5 -13.3L41.4 -13.3L41.4 -10.8L41.5 -10.8Q41.9 -12.1 42.9 -12.7Q43.9 -13.4 45.3 -13.4Q46.2 -13.4 46.9 -13.1Q47.7 -12.8 48.2 -12.2Q48.7 -11.6 48.9 -10.8L49 -10.8Q49.3 -11.6 49.8 -12.2Q50.4 -12.8 51.2 -13.1Q52 -13.4 53 -13.4Q54.3 -13.4 55.2 -12.9Q56.2 -12.4 56.7 -11.3Q57.2 -10.3 57.2 -8.9L57.2 -0L53.1 -0L53.1 -8Q53.1 -9 52.6 -9.5Q52.1 -10.1 51.2 -10.1Q50.6 -10.1 50.2 -9.8Q49.8 -9.6 49.6 -9.1Q49.3 -8.6 49.3 -8L49.3 -0L45.4 -0L45.4 -8.1Q45.4 -8.7 45.1 -9.1Q44.9 -9.6 44.5 -9.8Q44.1 -10.1 43.5 -10.1Q42.9 -10.1 42.5 -9.8Q42.1 -9.5 41.8 -9Q41.6 -8.5 41.6 -7.9L41.6 -0L37.5 -0ZM61.1 0.2Q60.5 0.2 60 -0.1Q59.5 -0.4 59.2 -0.9Q58.9 -1.4 58.9 -2Q58.9 -2.6 59.2 -3.1Q59.5 -3.6 60 -3.9Q60.5 -4.1 61.1 -4.1Q61.7 -4.1 62.2 -3.9Q62.7 -3.6 63 -3.1Q63.3 -2.6 63.3 -2Q63.3 -1.4 63 -0.9Q62.7 -0.4 62.2 -0.1Q61.7 0.2 61.1 0.2Z"/><text class="e" x="127.92" y="34.53" font-size="14" fill="#1D65D1" font-weight="700">RECHECK</text><text class="k" x="380" y="36.03" font-size="14" fill="#566270" text-anchor="end">재점검 비교</text><path d="M20 57H380" stroke="#E3E7EC" fill="none"/>
+  <text class="k" x="20" y="98" font-size="25" fill="#191F28" font-weight="700">13건 가운데 10건만</text>
+  <text class="k" x="20" y="132" font-size="25" fill="#191F28" font-weight="700">같은 조건에서 사라졌습니다</text>
+  <text class="k" x="20" y="188" font-size="44" fill="#1D65D1" font-weight="700" text-anchor="start">10건</text><text class="k" x="380" y="188" font-size="14.5" fill="#566270" text-anchor="end">같은 조건에서 사라진 것</text>
+  <path d="M20 238V668Q20 676 28 676H169.6Q185.6 676 192.22 681.76L197.38 686.24Q204 692 220 692H372Q380 692 380 684V238Q380 214 356 214H44Q20 214 20 238Z" fill="#1D65D1"/>
+  <path d="M20 700V904Q20 928 44 928H356Q380 928 380 904V716Q380 708 372 708H213.28Q197.28 708 190.66 702.24L185.5 697.76Q178.88 692 162.88 692H28Q20 692 20 700Z" fill="#E7ECF3"/>
+  <g class="all" opacity="0"><text class="k" x="36" y="246" font-size="16" fill="#FFFFFF" font-weight="700">지난번에 찾은 13건</text></g><g class="ok"><text class="k" x="36" y="246" font-size="16" fill="#FFFFFF" font-weight="700">같은 조건에서 사라진 10건</text></g>
+  <rect x="36" y="260" width="328" height="28" rx="8" fill="#FFFFFF"/><text class="k" x="48" y="279.4" font-size="15" fill="#191F28" font-weight="600">동적 SQL 문자열 검토</text><g class="ok"><path d="M339 274.5l4.27 4.27l8.07 -9.03" fill="none" stroke="#1D65D1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <rect x="36" y="292" width="328" height="28" rx="8" fill="#FFFFFF"/><text class="k" x="48" y="311.4" font-size="15" fill="#191F28" font-weight="600">JWT 고정 서명 키 검토</text><g class="ok"><path d="M339 306.5l4.27 4.27l8.07 -9.03" fill="none" stroke="#1D65D1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <rect x="36" y="324" width="328" height="28" rx="8" fill="#FFFFFF"/><text class="k" x="48" y="343.4" font-size="15" fill="#191F28" font-weight="600">쿠키 Secure 설정 검토</text><g class="ok"><path d="M339 338.5l4.27 4.27l8.07 -9.03" fill="none" stroke="#1D65D1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <rect x="36" y="356" width="328" height="28" rx="8" fill="#FFFFFF"/><text class="k" x="48" y="375.4" font-size="15" fill="#191F28" font-weight="600">동적 HTML 삽입 검토</text><g class="ok"><path d="M339 370.5l4.27 4.27l8.07 -9.03" fill="none" stroke="#1D65D1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <rect x="36" y="388" width="328" height="28" rx="8" fill="#FFFFFF"/><text class="k" x="48" y="407.4" font-size="15" fill="#191F28" font-weight="600">TLS 인증서 검증 해제</text><g class="ok"><path d="M339 402.5l4.27 4.27l8.07 -9.03" fill="none" stroke="#1D65D1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <rect x="36" y="420" width="328" height="28" rx="8" fill="#FFFFFF"/><text class="k" x="48" y="439.4" font-size="15" fill="#191F28" font-weight="600">요청 값의 리다이렉트 사용</text><g class="ok"><path d="M339 434.5l4.27 4.27l8.07 -9.03" fill="none" stroke="#1D65D1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <rect x="36" y="452" width="328" height="28" rx="8" fill="#FFFFFF"/><text class="k" x="48" y="471.4" font-size="15" fill="#191F28" font-weight="600">요청 값의 파일 경로 사용</text><g class="ok"><path d="M339 466.5l4.27 4.27l8.07 -9.03" fill="none" stroke="#1D65D1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <rect x="36" y="484" width="328" height="28" rx="8" fill="#FFFFFF"/><text class="k" x="48" y="503.4" font-size="15" fill="#191F28" font-weight="600">일반 난수로 인증 값 구성</text><g class="ok"><path d="M339 498.5l4.27 4.27l8.07 -9.03" fill="none" stroke="#1D65D1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <rect x="36" y="516" width="328" height="28" rx="8" fill="#FFFFFF"/><text class="k" x="48" y="535.4" font-size="15" fill="#191F28" font-weight="600">JWT 서명 없는 알고리즘 허용</text><g class="ok"><path d="M339 530.5l4.27 4.27l8.07 -9.03" fill="none" stroke="#1D65D1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <rect x="36" y="548" width="328" height="28" rx="8" fill="#FFFFFF"/><text class="k" x="48" y="567.4" font-size="15" fill="#191F28" font-weight="600">안전하지 않은 YAML 읽기</text><g class="ok"><path d="M339 562.5l4.27 4.27l8.07 -9.03" fill="none" stroke="#1D65D1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g class="ok"><text class="k" x="36" y="610" font-size="16" fill="#FFFFFF" font-weight="700">같은 규칙으로 그 파일을 끝까지</text><text class="k" x="36" y="634" font-size="16" fill="#FFFFFF" font-weight="700">다시 읽어도 나오지 않았습니다</text></g>
+  <text class="k" x="36" y="730" font-size="16" fill="#191F28" font-weight="700">비교할 수 없는 3건</text>
+  <g class="why"><text class="k" x="38" y="792" font-size="14.5" fill="#566270">이전 점검이 키를 하나씩 구분하지 않음</text><text class="k" x="38" y="854" font-size="14.5" fill="#566270">취약점 정보가 점검 사이에 바뀔 수 있음</text><text class="k" x="38" y="916" font-size="14.5" fill="#566270">그 파일의 검사가 끝나지 않음</text></g>
+  <g class="m0"><rect x="36" y="744" width="328" height="28" rx="8" fill="#FFFFFF"/><text class="k" x="48" y="763.4" font-size="15" fill="#191F28" font-weight="600">비밀정보 할당 패턴</text></g>
+  <g class="m1"><rect x="36" y="806" width="328" height="28" rx="8" fill="#FFFFFF"/><text class="k" x="48" y="825.4" font-size="15" fill="#191F28" font-weight="600">의존성 취약점</text></g>
+  <g class="m2"><rect x="36" y="868" width="328" height="28" rx="8" fill="#FFFFFF"/><text class="k" x="48" y="887.4" font-size="15" fill="#191F28" font-weight="600">SQL 문자열 입력 후보</text></g>
+  <rect y="948" width="400" height="86" fill="#F5F7FA"/>
+  <text class="k" x="20" y="976" font-size="14.5" fill="#566270">다시 발견</text><text class="k" x="20" y="1006" font-size="23" fill="#191F28" font-weight="700">0건</text>
+  <text class="k" x="120" y="976" font-size="14.5" fill="#566270">동일 조건에서 미검출</text><text class="k" x="120" y="1006" font-size="23" fill="#191F28" font-weight="700">10건</text>
+  <text class="k" x="290" y="976" font-size="14.5" fill="#566270">비교 불가</text><text class="k" x="290" y="1006" font-size="23" fill="#191F28" font-weight="700">3건</text>
+</svg>

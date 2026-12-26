@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="822" viewBox="0 0 400 822" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">한 줄이 빠져 남의 주문이 열릴 수 있었습니다</title>
+  <desc id="desc">로그인한 mina가 주소의 번호를 바꿔 주문을 엽니다. 샘플 코드의 11번째 줄은 번호만으로 주문을 찾아 jun의 주문을 가져옵니다. 고치기 전에는 주인을 확인하는 줄이 없어 jun의 주문이 그대로 응답으로 나갔습니다. 고친 뒤에는 주문의 owner_id와 로그인한 user.id가 다르면 404로 답하는 줄이 그 사이에서 막습니다. 점검 범위에 나온 결과는 ‘타인 데이터 응답 가능’에서 ‘본인 데이터만 응답’으로 바뀌었습니다.</desc>
+  <style>
+    text { font-family: "Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif; }
+    .m { font-family: Menlo,Consolas,"DejaVu Sans Mono",monospace; white-space: pre; }
+    .e { font-family: "Helvetica Neue",Arial,sans-serif; letter-spacing: .08em; }
+    .n { font-family: "Helvetica Neue",Arial,sans-serif; }
+    @media (prefers-reduced-motion: no-preference) {
+      .card { animation: card 12s ease-in-out infinite; }
+      .line { animation: line 12s ease-out infinite; }
+      .hole { animation: hole 12s infinite; }
+      .no { animation: no 12s infinite; }
+    }
+    @keyframes card { 0%, 4% { opacity: 1; transform: translateY(0px); } 17%, 26% { opacity: 1; transform: translateY(234px); } 28% { opacity: 0; transform: translateY(234px); } 28.1%, 31% { opacity: 0; transform: translateY(0px); } 34%, 36% { opacity: 1; transform: translateY(0px); } 41% { transform: translateY(3px); } 43%, 100% { opacity: 1; transform: none; } }
+    @keyframes line { 0%, 27% { opacity: 0; transform: translateX(-26px); } 33%, 100% { opacity: 1; transform: none; } }
+    @keyframes hole { 0%, 27% { opacity: 1; } 29%, 100% { opacity: 0; } }
+    @keyframes no { 0%, 41% { opacity: 0; } 44%, 100% { opacity: 1; } }
+  </style>
+  <rect width="400" height="822" fill="#FFF"/>
+  <path transform="translate(20 17) scale(0.22)" fill="#191F28" d="M28 2H29Q32 2 32 6V37Q32 43 36 47L38 49Q42 53 42 59V94Q42 98 38 98H27C10 98 2 90 2 73V27C2 10 10 2 28 2ZM46 2H72C90 2 98 10 98 28V72C98 90 90 98 72 98H56Q52 98 52 94V58Q52 48 47 43L46 42Q42 38 42 32V6Q42 2 46 2Z"/><path transform="translate(51.22 37.03)" fill="#191F28" d="M8.7 -10.2L0.4 -10.2L0.4 -13.3L8.7 -13.3ZM6.3 -16.4L6.3 -4.2Q6.3 -3.8 6.4 -3.5Q6.6 -3.3 6.8 -3.2Q7.1 -3.1 7.4 -3Q7.9 -3 8.9 -3.1L8.9 0Q8 0.2 6.8 0.2Q5.4 0.2 4.3 -0.2Q3.3 -0.6 2.7 -1.5Q2.2 -2.4 2.2 -3.7L2.2 -16.4ZM15.9 0.3Q13.9 0.3 12.4 -0.6Q10.9 -1.4 10.1 -2.9Q9.2 -4.5 9.2 -6.6Q9.2 -8.6 10.1 -10.2Q10.9 -11.7 12.4 -12.6Q13.8 -13.4 15.8 -13.4Q17.7 -13.4 19.1 -12.6Q20.6 -11.9 21.4 -10.3Q22.2 -8.8 22.2 -6.7L22.2 -5.6L10.7 -5.6L10.7 -8L18.3 -8Q18.3 -8.7 18 -9.3Q17.7 -9.8 17.1 -10.1Q16.6 -10.4 15.9 -10.4Q15.2 -10.4 14.6 -10.1Q14 -9.8 13.7 -9.2Q13.3 -8.7 13.3 -8L13.3 -5.5Q13.3 -4.7 13.6 -4.1Q14 -3.4 14.6 -3.1Q15.2 -2.7 16 -2.7Q16.6 -2.7 17 -2.9Q17.5 -3.1 17.8 -3.3Q18.1 -3.6 18.3 -4L22.1 -4Q21.9 -2.7 21.1 -1.7Q20.3 -0.8 18.9 -0.3Q17.6 0.3 15.9 0.3ZM31.8 -13.3L35.9 -13.3L35.9 -0L32 -0L32 -2.4L31.8 -2.4Q31.4 -1.2 30.3 -0.5Q29.3 0.2 27.8 0.2Q26.4 0.2 25.4 -0.4Q24.4 -1.1 23.8 -2.2Q23.2 -3.3 23.2 -4.8L23.2 -13.3L27.4 -13.3L27.4 -5.6Q27.4 -4.9 27.6 -4.3Q27.9 -3.8 28.3 -3.5Q28.8 -3.2 29.5 -3.2Q30.1 -3.2 30.7 -3.5Q31.2 -3.8 31.5 -4.4Q31.8 -5 31.8 -5.7ZM37.5 -13.3L41.4 -13.3L41.4 -10.8L41.5 -10.8Q41.9 -12.1 42.9 -12.7Q43.9 -13.4 45.3 -13.4Q46.2 -13.4 46.9 -13.1Q47.7 -12.8 48.2 -12.2Q48.7 -11.6 48.9 -10.8L49 -10.8Q49.3 -11.6 49.8 -12.2Q50.4 -12.8 51.2 -13.1Q52 -13.4 53 -13.4Q54.3 -13.4 55.2 -12.9Q56.2 -12.4 56.7 -11.3Q57.2 -10.3 57.2 -8.9L57.2 -0L53.1 -0L53.1 -8Q53.1 -9 52.6 -9.5Q52.1 -10.1 51.2 -10.1Q50.6 -10.1 50.2 -9.8Q49.8 -9.6 49.6 -9.1Q49.3 -8.6 49.3 -8L49.3 -0L45.4 -0L45.4 -8.1Q45.4 -8.7 45.1 -9.1Q44.9 -9.6 44.5 -9.8Q44.1 -10.1 43.5 -10.1Q42.9 -10.1 42.5 -9.8Q42.1 -9.5 41.8 -9Q41.6 -8.5 41.6 -7.9L41.6 -0L37.5 -0ZM61.1 0.2Q60.5 0.2 60 -0.1Q59.5 -0.4 59.2 -0.9Q58.9 -1.4 58.9 -2Q58.9 -2.6 59.2 -3.1Q59.5 -3.6 60 -3.9Q60.5 -4.1 61.1 -4.1Q61.7 -4.1 62.2 -3.9Q62.7 -3.6 63 -3.1Q63.3 -2.6 63.3 -2Q63.3 -1.4 63 -0.9Q62.7 -0.4 62.2 -0.1Q61.7 0.2 61.1 0.2Z"/><text class="e" x="127.92" y="34.53" font-size="14" fill="#1D65D1" font-weight="700">MISSING LINE</text><text class="k" x="380" y="36.03" font-size="14" fill="#566270" text-anchor="end">주인 확인</text><path d="M20 57H380" stroke="#E3E7EC" fill="none"/>
+  <text class="k" x="20" y="98" font-size="25" fill="#191F28" font-weight="700">한 줄이 빠져 남의 주문이</text>
+  <text class="k" x="20" y="132" font-size="25" fill="#191F28" font-weight="700">열릴 수 있었습니다</text>
+  <path d="M20 190V424Q20 432 28 432H169.6Q185.6 432 193.05 438.48L198.85 443.52Q206.3 450 222.3 450H372Q380 450 380 442V190Q380 164 354 164H46Q20 164 20 190Z" fill="#191F28"/>
+  <path d="M20 524V648Q20 674 46 674H354Q380 674 380 648V542Q380 534 372 534H214.74Q198.74 534 191.29 527.52L185.49 522.48Q178.04 516 162.04 516H28Q20 516 20 524Z" fill="#191F28"/>
+  <g class="hole" opacity="0"><path d="M20 432H169.6Q185.6 432 193.05 438.48L198.85 443.52Q206.3 450 222.3 450H380V534H214.74Q198.74 534 191.29 527.52L185.49 522.48Q178.04 516 162.04 516H20Z" fill="#EDF4FF"/><text class="k" x="36" y="489" font-size="16.5" fill="#1D65D1" font-weight="700">주인을 확인하는 줄이 없습니다</text></g>
+  <g class="line"><path d="M20 432H169.6Q185.6 432 193.05 438.48L198.85 443.52Q206.3 450 222.3 450H380V534H214.74Q198.74 534 191.29 527.52L185.49 522.48Q178.04 516 162.04 516H20Z" fill="#1D65D1"/><text class="m" x="36" y="478" font-size="14.4" fill="#9CC0FF" font-weight="700" textLength="8.67" lengthAdjust="spacingAndGlyphs">+</text><text class="m" x="62" y="478" font-size="14.4" fill="#DCE9FD" textLength="34.68" lengthAdjust="spacingAndGlyphs">if (</text><text class="m" x="96.68" y="478" font-size="14.4" fill="#FFFFFF" font-weight="700" textLength="216.72" lengthAdjust="spacingAndGlyphs">data.owner_id !== user.id</text><text class="m" x="313.4" y="478" font-size="14.4" fill="#DCE9FD" textLength="8.67" lengthAdjust="spacingAndGlyphs">)</text><text class="m" x="78.86" y="502" font-size="14" fill="#DCE9FD" textLength="219.13" lengthAdjust="spacingAndGlyphs">return … { status: 404 });</text></g>
+  <text class="k" x="36" y="195" font-size="14.5" fill="#AEB9C7">로그인한 mina가 연 주소</text>
+  <rect x="36" y="207" width="200" height="31" rx="15.5" fill="#2C3440"/>
+  <text class="m" x="49" y="227.5" font-size="14" fill="#C6CFDA" textLength="126.42" lengthAdjust="spacingAndGlyphs">/api/orders?id=</text><text class="m" x="175.42" y="227.5" font-size="14" fill="#FFFFFF" font-weight="700" textLength="33.71" lengthAdjust="spacingAndGlyphs">1043</text>
+  <text class="m" x="36" y="275" font-size="14" fill="#8491A1">11</text><text class="m" x="62" y="275" font-size="14" fill="#AEB9C7" textLength="227.56" lengthAdjust="spacingAndGlyphs">… = await db.from('orders')</text>
+  <text class="m" x="78.86" y="299" font-size="14" fill="#AEB9C7" textLength="235.98" lengthAdjust="spacingAndGlyphs">.select('id,owner_id,title')</text>
+  <text class="m" x="78.86" y="323" font-size="14" fill="#FFFFFF" font-weight="700" textLength="109.56" lengthAdjust="spacingAndGlyphs">.eq('id', id)</text><text class="m" x="188.42" y="323" font-size="14" fill="#AEB9C7" textLength="126.42" lengthAdjust="spacingAndGlyphs">.maybeSingle();</text>
+  <text class="k" x="36" y="358" font-size="14.5" fill="#AEB9C7">그 번호로 찾은 주문</text>
+  <text class="m" x="36" y="566" font-size="14" fill="#8491A1">15</text><text class="m" x="62" y="566" font-size="14" fill="#AEB9C7" textLength="227.56" lengthAdjust="spacingAndGlyphs">return Response.json(data);</text>
+  <text class="k" x="36" y="600" font-size="14.5" fill="#AEB9C7">mina가 받는 답</text>
+  <g class="no"><rect x="36" y="611" width="262" height="48" rx="10" fill="none" stroke="#9CC0FF" stroke-width="1.8"/><text class="k" x="52" y="641" font-size="18" fill="#FFFFFF" font-weight="700">주문이 없습니다</text><text class="m" x="253.2" y="640.5" font-size="16" fill="#9CC0FF" font-weight="700" textLength="28.9" lengthAdjust="spacingAndGlyphs">404</text></g>
+  <g class="card"><rect x="36" y="376" width="262" height="50" rx="10" fill="#FFFFFF"/><text class="k" x="52" y="407.5" font-size="18" fill="#191F28" font-weight="700">jun의 주문</text><text class="m" x="168.9" y="406.5" font-size="14.4" fill="#566270" textLength="78.02" lengthAdjust="spacingAndGlyphs">owner_id:</text><text class="m" x="255.59" y="406.5" font-size="14.4" fill="#1D65D1" font-weight="700" textLength="26.01" lengthAdjust="spacingAndGlyphs">jun</text></g>
+  <rect y="694" width="400" height="128" fill="#F5F7FA"/>
+  <text class="k" x="20" y="723" font-size="14.5" fill="#566270">점검 범위에 나온 결과 · 고치기 전 → 뒤</text>
+  <text class="k" x="20" y="751" font-size="18" fill="#191F28" font-weight="700">타인 데이터 응답 가능</text>
+  <text class="k" x="20" y="777" font-size="18" fill="#1D65D1" font-weight="700"><tspan fill="#566270" font-weight="400">→ </tspan>본인 데이터만 응답</text>
+  <text class="k" x="20" y="805" font-size="14" fill="#566270">로그인 없이 볼 수 있는 샘플 주문 서비스의 결과</text>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="1012" viewBox="0 0 400 1012" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">코드는 네트워크가 끊긴 곳에서만 읽고, 끝나면 지웁니다</title>
+  <desc id="desc">점검할 코드가 지나가는 길입니다. GitHub에서 고른 폴더의 코드 파일을 Supabase Storage의 비공개 보관함에 묶어 두고, 네트워크가 끊긴 Vercel Sandbox 분석 환경으로 옮깁니다. 분석 환경은 코드 규칙, 비밀정보, 입력 흐름과 주인 확인을 살피며 코드를 설치하거나 실행하지 않습니다. 밖으로 나오는 것은 두 가지입니다. 찾은 위치와 점검 범위는 Supabase PostgreSQL에 저장하고, requests 2.19.1 같은 패키지 이름과 버전은 OSV에서 취약점을 조회하는 데 씁니다. 점검이 끝나면 분석 환경을 끄고, 보관한 코드를 지우고, 지워졌는지 다시 확인합니다.</desc>
+  <style>
+    text { font-family: "Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif; }
+    .m { font-family: Menlo,Consolas,"DejaVu Sans Mono",monospace; white-space: pre; }
+    .e { font-family: "Helvetica Neue",Arial,sans-serif; letter-spacing: .08em; }
+    .n { font-family: "Helvetica Neue",Arial,sans-serif; }
+    @media (prefers-reduced-motion: no-preference) {
+      .go1 { animation: go1 12s ease-in-out infinite; }
+      .go2 { animation: go2 12s ease-in-out infinite; }
+      .out1 { animation: out1 12s ease-in-out infinite; }
+      .out2 { animation: out2 12s ease-in-out infinite; }
+      .r1 { animation: r1 12s infinite; }
+      .r2 { animation: r2 12s infinite; }
+      .r3 { animation: r3 12s infinite; }
+      .t1 { animation: t1 12s infinite; }
+      .t2 { animation: t2 12s infinite; }
+      .t3 { animation: t3 12s infinite; }
+    }
+    @keyframes go1 { 0%, 2% { opacity: 0; transform: translate(0, -20px); } 3% { opacity: 1; transform: translate(0, -20px); } 8%, 9% { opacity: 1; transform: none; } 10%, 100% { opacity: 0; transform: none; } }
+    @keyframes go2 { 0%, 10% { opacity: 0; transform: none; } 11% { opacity: 1; transform: none; } 17% { opacity: 1; transform: translate(0, 56px); } 19%, 100% { opacity: 0; transform: translate(0, 56px); } }
+    @keyframes out1 { 0%, 30% { opacity: 0; transform: translate(0, -54px); } 31% { opacity: 1; transform: translate(0, -54px); } 37% { opacity: 1; transform: none; } 39%, 100% { opacity: 0; transform: none; } }
+    @keyframes out2 { 0%, 32% { opacity: 0; transform: translate(0, -54px); } 33% { opacity: 1; transform: translate(0, -54px); } 39% { opacity: 1; transform: none; } 41%, 100% { opacity: 0; transform: none; } }
+    @keyframes r1 { 0%, 18% { opacity: .35; } 20%, 100% { opacity: 1; } }
+    @keyframes r2 { 0%, 21% { opacity: .35; } 23%, 100% { opacity: 1; } }
+    @keyframes r3 { 0%, 24% { opacity: .35; } 26%, 100% { opacity: 1; } }
+    @keyframes t1 { 0%, 41% { opacity: 0; } 42.5%, 100% { opacity: 1; } }
+    @keyframes t2 { 0%, 44% { opacity: 0; } 45.5%, 100% { opacity: 1; } }
+    @keyframes t3 { 0%, 47% { opacity: 0; } 48.5%, 100% { opacity: 1; } }
+  </style>
+  <rect width="400" height="1012" fill="#FFF"/>
+  <path transform="translate(20 17) scale(0.22)" fill="#191F28" d="M28 2H29Q32 2 32 6V37Q32 43 36 47L38 49Q42 53 42 59V94Q42 98 38 98H27C10 98 2 90 2 73V27C2 10 10 2 28 2ZM46 2H72C90 2 98 10 98 28V72C98 90 90 98 72 98H56Q52 98 52 94V58Q52 48 47 43L46 42Q42 38 42 32V6Q42 2 46 2Z"/><path transform="translate(51.22 37.03)" fill="#191F28" d="M8.7 -10.2L0.4 -10.2L0.4 -13.3L8.7 -13.3ZM6.3 -16.4L6.3 -4.2Q6.3 -3.8 6.4 -3.5Q6.6 -3.3 6.8 -3.2Q7.1 -3.1 7.4 -3Q7.9 -3 8.9 -3.1L8.9 0Q8 0.2 6.8 0.2Q5.4 0.2 4.3 -0.2Q3.3 -0.6 2.7 -1.5Q2.2 -2.4 2.2 -3.7L2.2 -16.4ZM15.9 0.3Q13.9 0.3 12.4 -0.6Q10.9 -1.4 10.1 -2.9Q9.2 -4.5 9.2 -6.6Q9.2 -8.6 10.1 -10.2Q10.9 -11.7 12.4 -12.6Q13.8 -13.4 15.8 -13.4Q17.7 -13.4 19.1 -12.6Q20.6 -11.9 21.4 -10.3Q22.2 -8.8 22.2 -6.7L22.2 -5.6L10.7 -5.6L10.7 -8L18.3 -8Q18.3 -8.7 18 -9.3Q17.7 -9.8 17.1 -10.1Q16.6 -10.4 15.9 -10.4Q15.2 -10.4 14.6 -10.1Q14 -9.8 13.7 -9.2Q13.3 -8.7 13.3 -8L13.3 -5.5Q13.3 -4.7 13.6 -4.1Q14 -3.4 14.6 -3.1Q15.2 -2.7 16 -2.7Q16.6 -2.7 17 -2.9Q17.5 -3.1 17.8 -3.3Q18.1 -3.6 18.3 -4L22.1 -4Q21.9 -2.7 21.1 -1.7Q20.3 -0.8 18.9 -0.3Q17.6 0.3 15.9 0.3ZM31.8 -13.3L35.9 -13.3L35.9 -0L32 -0L32 -2.4L31.8 -2.4Q31.4 -1.2 30.3 -0.5Q29.3 0.2 27.8 0.2Q26.4 0.2 25.4 -0.4Q24.4 -1.1 23.8 -2.2Q23.2 -3.3 23.2 -4.8L23.2 -13.3L27.4 -13.3L27.4 -5.6Q27.4 -4.9 27.6 -4.3Q27.9 -3.8 28.3 -3.5Q28.8 -3.2 29.5 -3.2Q30.1 -3.2 30.7 -3.5Q31.2 -3.8 31.5 -4.4Q31.8 -5 31.8 -5.7ZM37.5 -13.3L41.4 -13.3L41.4 -10.8L41.5 -10.8Q41.9 -12.1 42.9 -12.7Q43.9 -13.4 45.3 -13.4Q46.2 -13.4 46.9 -13.1Q47.7 -12.8 48.2 -12.2Q48.7 -11.6 48.9 -10.8L49 -10.8Q49.3 -11.6 49.8 -12.2Q50.4 -12.8 51.2 -13.1Q52 -13.4 53 -13.4Q54.3 -13.4 55.2 -12.9Q56.2 -12.4 56.7 -11.3Q57.2 -10.3 57.2 -8.9L57.2 -0L53.1 -0L53.1 -8Q53.1 -9 52.6 -9.5Q52.1 -10.1 51.2 -10.1Q50.6 -10.1 50.2 -9.8Q49.8 -9.6 49.6 -9.1Q49.3 -8.6 49.3 -8L49.3 -0L45.4 -0L45.4 -8.1Q45.4 -8.7 45.1 -9.1Q44.9 -9.6 44.5 -9.8Q44.1 -10.1 43.5 -10.1Q42.9 -10.1 42.5 -9.8Q42.1 -9.5 41.8 -9Q41.6 -8.5 41.6 -7.9L41.6 -0L37.5 -0ZM61.1 0.2Q60.5 0.2 60 -0.1Q59.5 -0.4 59.2 -0.9Q58.9 -1.4 58.9 -2Q58.9 -2.6 59.2 -3.1Q59.5 -3.6 60 -3.9Q60.5 -4.1 61.1 -4.1Q61.7 -4.1 62.2 -3.9Q62.7 -3.6 63 -3.1Q63.3 -2.6 63.3 -2Q63.3 -1.4 63 -0.9Q62.7 -0.4 62.2 -0.1Q61.7 0.2 61.1 0.2Z"/><text class="e" x="127.92" y="34.53" font-size="14" fill="#1D65D1" font-weight="700">ARCHITECTURE</text><text class="k" x="380" y="36.03" font-size="14" fill="#566270" text-anchor="end">전체 구조</text><path d="M20 57H380" stroke="#E3E7EC" fill="none"/>
+  <text class="k" x="20" y="98" font-size="25" fill="#191F28" font-weight="700">네트워크가 끊긴 곳에서만</text>
+  <text class="k" x="20" y="132" font-size="25" fill="#191F28" font-weight="700">코드를 읽고, 끝나면 지웁니다</text>
+  <rect x="20.6" y="330" width="358.8" height="310" fill="#191F28"/>
+  <path d="M20 190V340Q20 348 28 348H169.6Q185.6 348 193.05 354.48L198.85 359.52Q206.3 366 222.3 366H372Q380 366 380 358V190Q380 164 354 164H46Q20 164 20 190Z" fill="#EDF4FF"/>
+  <path d="M20 606V832Q20 858 46 858H354Q380 858 380 832V624Q380 616 372 616H214.74Q198.74 616 191.29 609.52L185.49 604.48Q178.04 598 162.04 598H28Q20 598 20 606Z" fill="#EDF4FF"/>
+  <text class="k" x="40" y="195" font-size="14.5" fill="#566270">안으로 들어가는 것</text>
+  <text class="k" x="40" y="226" font-size="18" fill="#191F28" font-weight="700">GitHub에서 고른 폴더</text>
+  <rect x="40" y="239" width="133.56" height="32" rx="9" fill="#FFFFFF"/><text class="m" x="52" y="260" font-size="14" fill="#1D65D1" font-weight="700" textLength="109.56" lengthAdjust="spacingAndGlyphs">checkout-api/</text>
+  <path d="M52 279V298" fill="none" stroke="#1D65D1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M46 294L52 300L58 294" fill="none" stroke="#1D65D1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="k" x="40" y="328" font-size="18" fill="#191F28" font-weight="700">비공개 보관함</text><text class="k" x="162" y="327" font-size="14.5" fill="#566270">Supabase Storage</text>
+  <path d="M320 322V376" fill="none" stroke="#1D65D1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M314 372L320 378L326 372" fill="none" stroke="#1D65D1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="k" x="40" y="390" font-size="14.5" fill="#AEB9C7">Vercel Sandbox</text>
+  <text class="k" x="40" y="422" font-size="21" fill="#FFFFFF" font-weight="700">분석 환경</text>
+  <g stroke="#9CC0FF" stroke-width="2.4" stroke-linecap="round" fill="none"><path d="M156 415h11M183 415h11M171 421l8 -12"/></g><circle cx="156" cy="415" r="3.6" fill="#9CC0FF"/><circle cx="194" cy="415" r="3.6" fill="#9CC0FF"/><text class="k" x="208" y="421" font-size="15.5" fill="#9CC0FF" font-weight="700">네트워크 끊김</text>
+  <g class="r1"><path d="M40 457h7" fill="none" stroke="#9CC0FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text class="k" x="58" y="462" font-size="17" fill="#FFFFFF" font-weight="700">코드 규칙</text><text class="k" x="358" y="462" font-size="15" fill="#AEB9C7" text-anchor="end">Semgrep</text></g>
+  <g class="r2"><path d="M40 487h7" fill="none" stroke="#9CC0FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text class="k" x="58" y="492" font-size="17" fill="#FFFFFF" font-weight="700">비밀정보</text><text class="k" x="358" y="492" font-size="15" fill="#AEB9C7" text-anchor="end">Gitleaks</text></g>
+  <g class="r3"><path d="M40 517h7" fill="none" stroke="#9CC0FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text class="k" x="58" y="522" font-size="17" fill="#FFFFFF" font-weight="700">입력 흐름 · 주인 확인</text><text class="k" x="358" y="522" font-size="15" fill="#AEB9C7" text-anchor="end">직접 제작</text></g>
+  <text class="k" x="40" y="568" font-size="16" fill="#FFFFFF" font-weight="700">맡긴 코드를 읽기만 합니다</text>
+  <text class="k" x="40" y="652" font-size="14.5" fill="#566270">밖으로 나오는 것</text>
+  <text class="k" x="40" y="684" font-size="18" fill="#191F28" font-weight="700">찾은 위치와 점검 범위</text>
+  <rect x="40" y="697" width="200.99" height="32" rx="9" fill="#FFFFFF"/><text class="m" x="52" y="718" font-size="14" fill="#1D65D1" font-weight="700" textLength="176.99" lengthAdjust="spacingAndGlyphs">user.repository.ts:42</text>
+  <text class="k" x="40" y="750" font-size="14.5" fill="#566270">Supabase PostgreSQL에 저장</text>
+  <text class="k" x="40" y="790" font-size="18" fill="#191F28" font-weight="700">패키지 이름과 버전</text>
+  <rect x="40" y="803" width="150.42" height="32" rx="9" fill="#FFFFFF"/><text class="m" x="52" y="824" font-size="14" fill="#1D65D1" font-weight="700" textLength="126.42" lengthAdjust="spacingAndGlyphs">requests 2.19.1</text>
+  <text class="k" x="210" y="824" font-size="14.5" fill="#566270">OSV에서 조회</text>
+  <path d="M320 586V638" fill="none" stroke="#1D65D1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M314 634L320 640L326 634" fill="none" stroke="#1D65D1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="go1" cx="52" cy="300" r="7" fill="#1D65D1" opacity="0"/><circle class="go2" cx="320" cy="322" r="7" fill="#1D65D1" opacity="0"/><circle class="out1" cx="320" cy="640" r="7" fill="#1D65D1" opacity="0"/>
+  <rect y="880" width="400" height="132" fill="#F5F7FA"/>
+  <text class="k" x="20" y="908" font-size="14.5" fill="#566270">점검이 끝나면</text>
+  <circle cx="30" cy="930" r="9" fill="#FFF" stroke="#C3CDD9" stroke-width="2"/><g class="t1"><circle cx="30" cy="930" r="10" fill="#1D65D1"/><path d="M25 930l3.51 3.51l6.63 -7.41" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g><text class="k" x="50" y="936" font-size="17" fill="#191F28" font-weight="700">분석 환경 끄기</text><circle cx="30" cy="958" r="9" fill="#FFF" stroke="#C3CDD9" stroke-width="2"/><g class="t2"><circle cx="30" cy="958" r="10" fill="#1D65D1"/><path d="M25 958l3.51 3.51l6.63 -7.41" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g><text class="k" x="50" y="964" font-size="17" fill="#191F28" font-weight="700">보관한 코드 지우기</text><circle cx="30" cy="986" r="9" fill="#FFF" stroke="#C3CDD9" stroke-width="2"/><g class="t3"><circle cx="30" cy="986" r="10" fill="#1D65D1"/><path d="M25 986l3.51 3.51l6.63 -7.41" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g><text class="k" x="50" y="992" font-size="17" fill="#191F28" font-weight="700">지워졌는지 다시 확인</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="844" viewBox="0 0 400 844" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">두 번째에는 흐름 분석을 건너뛰었습니다</title>
+  <desc id="desc">같은 코드를 두 번 점검하며 분석 환경이 켜져 있던 시간을 쟀습니다. 첫 점검은 11.0초, 같은 코드로 다시 한 점검은 5.5초입니다. 고른 코드, 규칙, 분석 도구, 점검 설정이 모두 같으면 코드 규칙 검사와 입력 흐름, 주인 확인은 지난번 결과를 꺼내 씁니다. 코드를 새로 받아 확인하는 일과 비밀정보 찾기, 패키지 취약점 조회는 매번 새로 합니다. 흐름 분석 횟수는 1번에서 0번으로 줄었고, 결과는 첫 점검과 같았습니다.</desc>
+  <style>
+    text { font-family: "Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif; }
+    .m { font-family: Menlo,Consolas,"DejaVu Sans Mono",monospace; white-space: pre; }
+    .e { font-family: "Helvetica Neue",Arial,sans-serif; letter-spacing: .08em; }
+    .n { font-family: "Helvetica Neue",Arial,sans-serif; }
+    @media (prefers-reduced-motion: no-preference) {
+      .b1 { animation: b1 12s linear infinite; transform-box: fill-box; transform-origin: 0 50%; }
+      .b2 { animation: b2 12s linear infinite; transform-box: fill-box; transform-origin: 0 50%; }
+      .v1 { animation: v1 12s infinite; }
+      .v2 { animation: v2 12s infinite; }
+      .kept { animation: kept 12s ease-in-out infinite; }
+      .gone { animation: v2 12s infinite; }
+    }
+    @keyframes b1 { 0%, 2% { transform: scaleX(0); } 24%, 100% { transform: none; } }
+    @keyframes b2 { 0%, 33% { transform: scaleX(0); } 44%, 100% { transform: none; } }
+    @keyframes v1 { 0%, 23% { opacity: 0; } 25%, 100% { opacity: 1; } }
+    @keyframes v2 { 0%, 43% { opacity: 0; } 45%, 100% { opacity: 1; } }
+    @keyframes kept { 0%, 25% { opacity: 0; transform: translateY(-8px); } 31%, 100% { opacity: 1; transform: none; } }
+  </style>
+  <rect width="400" height="844" fill="#FFF"/>
+  <path transform="translate(20 17) scale(0.22)" fill="#191F28" d="M28 2H29Q32 2 32 6V37Q32 43 36 47L38 49Q42 53 42 59V94Q42 98 38 98H27C10 98 2 90 2 73V27C2 10 10 2 28 2ZM46 2H72C90 2 98 10 98 28V72C98 90 90 98 72 98H56Q52 98 52 94V58Q52 48 47 43L46 42Q42 38 42 32V6Q42 2 46 2Z"/><path transform="translate(51.22 37.03)" fill="#191F28" d="M8.7 -10.2L0.4 -10.2L0.4 -13.3L8.7 -13.3ZM6.3 -16.4L6.3 -4.2Q6.3 -3.8 6.4 -3.5Q6.6 -3.3 6.8 -3.2Q7.1 -3.1 7.4 -3Q7.9 -3 8.9 -3.1L8.9 0Q8 0.2 6.8 0.2Q5.4 0.2 4.3 -0.2Q3.3 -0.6 2.7 -1.5Q2.2 -2.4 2.2 -3.7L2.2 -16.4ZM15.9 0.3Q13.9 0.3 12.4 -0.6Q10.9 -1.4 10.1 -2.9Q9.2 -4.5 9.2 -6.6Q9.2 -8.6 10.1 -10.2Q10.9 -11.7 12.4 -12.6Q13.8 -13.4 15.8 -13.4Q17.7 -13.4 19.1 -12.6Q20.6 -11.9 21.4 -10.3Q22.2 -8.8 22.2 -6.7L22.2 -5.6L10.7 -5.6L10.7 -8L18.3 -8Q18.3 -8.7 18 -9.3Q17.7 -9.8 17.1 -10.1Q16.6 -10.4 15.9 -10.4Q15.2 -10.4 14.6 -10.1Q14 -9.8 13.7 -9.2Q13.3 -8.7 13.3 -8L13.3 -5.5Q13.3 -4.7 13.6 -4.1Q14 -3.4 14.6 -3.1Q15.2 -2.7 16 -2.7Q16.6 -2.7 17 -2.9Q17.5 -3.1 17.8 -3.3Q18.1 -3.6 18.3 -4L22.1 -4Q21.9 -2.7 21.1 -1.7Q20.3 -0.8 18.9 -0.3Q17.6 0.3 15.9 0.3ZM31.8 -13.3L35.9 -13.3L35.9 -0L32 -0L32 -2.4L31.8 -2.4Q31.4 -1.2 30.3 -0.5Q29.3 0.2 27.8 0.2Q26.4 0.2 25.4 -0.4Q24.4 -1.1 23.8 -2.2Q23.2 -3.3 23.2 -4.8L23.2 -13.3L27.4 -13.3L27.4 -5.6Q27.4 -4.9 27.6 -4.3Q27.9 -3.8 28.3 -3.5Q28.8 -3.2 29.5 -3.2Q30.1 -3.2 30.7 -3.5Q31.2 -3.8 31.5 -4.4Q31.8 -5 31.8 -5.7ZM37.5 -13.3L41.4 -13.3L41.4 -10.8L41.5 -10.8Q41.9 -12.1 42.9 -12.7Q43.9 -13.4 45.3 -13.4Q46.2 -13.4 46.9 -13.1Q47.7 -12.8 48.2 -12.2Q48.7 -11.6 48.9 -10.8L49 -10.8Q49.3 -11.6 49.8 -12.2Q50.4 -12.8 51.2 -13.1Q52 -13.4 53 -13.4Q54.3 -13.4 55.2 -12.9Q56.2 -12.4 56.7 -11.3Q57.2 -10.3 57.2 -8.9L57.2 -0L53.1 -0L53.1 -8Q53.1 -9 52.6 -9.5Q52.1 -10.1 51.2 -10.1Q50.6 -10.1 50.2 -9.8Q49.8 -9.6 49.6 -9.1Q49.3 -8.6 49.3 -8L49.3 -0L45.4 -0L45.4 -8.1Q45.4 -8.7 45.1 -9.1Q44.9 -9.6 44.5 -9.8Q44.1 -10.1 43.5 -10.1Q42.9 -10.1 42.5 -9.8Q42.1 -9.5 41.8 -9Q41.6 -8.5 41.6 -7.9L41.6 -0L37.5 -0ZM61.1 0.2Q60.5 0.2 60 -0.1Q59.5 -0.4 59.2 -0.9Q58.9 -1.4 58.9 -2Q58.9 -2.6 59.2 -3.1Q59.5 -3.6 60 -3.9Q60.5 -4.1 61.1 -4.1Q61.7 -4.1 62.2 -3.9Q62.7 -3.6 63 -3.1Q63.3 -2.6 63.3 -2Q63.3 -1.4 63 -0.9Q62.7 -0.4 62.2 -0.1Q61.7 0.2 61.1 0.2Z"/><text class="e" x="127.92" y="34.53" font-size="14" fill="#1D65D1" font-weight="700">REUSE</text><text class="k" x="380" y="36.03" font-size="14" fill="#566270" text-anchor="end">분석 결과 재사용</text><path d="M20 57H380" stroke="#E3E7EC" fill="none"/>
+  <text class="k" x="20" y="98" font-size="25" fill="#191F28" font-weight="700">두 번째에는 흐름 분석을</text>
+  <text class="k" x="20" y="132" font-size="25" fill="#191F28" font-weight="700">건너뛰었습니다</text>
+  <text class="k" x="20" y="188" font-size="44" fill="#1D65D1" font-weight="700" text-anchor="start"><tspan font-size="24" fill="#566270">11.0초 →</tspan><tspan dx="7.04">5.5초</tspan></text><text class="k" x="380" y="188" font-size="14.5" fill="#566270" text-anchor="end">분석 환경을 쓴 시간</text>
+  <text class="k" x="20" y="238" font-size="16" fill="#191F28" font-weight="700">첫 점검</text>
+  <g class="b1"><rect x="20" y="250" width="360" height="40" rx="7" fill="#191F28"/></g><g class="v1"><text class="k" x="366" y="278" font-size="21" fill="#FFFFFF" font-weight="700" text-anchor="end">11.0초</text></g>
+  <text class="k" x="20" y="318" font-size="16" fill="#1D65D1" font-weight="700">같은 코드로 다시</text>
+  <g class="b2"><rect x="20" y="330" width="181.05" height="40" rx="7" fill="#1D65D1"/></g>
+  <g class="gone"><rect x="208.05" y="331" width="170.95" height="38" rx="7" fill="none" stroke="#A9B6C6" stroke-width="1.8" stroke-dasharray="5 6"/><text class="k" x="293.52" y="355.5" font-size="14.5" fill="#566270" text-anchor="middle">줄어든 시간</text></g><g class="v2"><text class="k" x="187.05" y="358" font-size="21" fill="#FFFFFF" font-weight="700" text-anchor="end">5.5초</text></g>
+  <path d="M20 422V526Q20 534 28 534H162.4Q178.4 534 185.02 539.76L190.18 544.24Q196.8 550 212.8 550H372Q380 550 380 542V422Q380 398 356 398H44Q20 398 20 422Z" fill="#F5F7FA"/>
+  <path d="M20 558V688Q20 712 44 712H356Q380 712 380 688V574Q380 566 372 566H206.08Q190.08 566 183.46 560.24L178.3 555.76Q171.68 550 155.68 550H28Q20 550 20 558Z" fill="#1D65D1"/>
+  <text class="k" x="40" y="430" font-size="14.5" fill="#566270">매번 새로 하는 일</text>
+  <path d="M40 456l4.5 4.5l8.5 -9.5" fill="none" stroke="#566270" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><text class="k" x="66" y="462" font-size="17" fill="#191F28" font-weight="700">코드 받아 확인</text><path d="M208 456l4.5 4.5l8.5 -9.5" fill="none" stroke="#566270" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><text class="k" x="234" y="462" font-size="17" fill="#191F28" font-weight="700">비밀정보 찾기</text>
+  <path d="M40 488l4.5 4.5l8.5 -9.5" fill="none" stroke="#566270" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><text class="k" x="66" y="494" font-size="17" fill="#191F28" font-weight="700">패키지 취약점 조회</text>
+  <text class="k" x="40" y="582" font-size="14.5" fill="#DCE9FD">지난번 결과를 꺼내 쓰는 일</text>
+  <g class="kept"><path d="M40 608l4.5 4.5l8.5 -9.5" fill="none" stroke="#9CC0FF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><text class="k" x="66" y="614" font-size="17" fill="#FFFFFF" font-weight="700">코드 규칙 검사</text><path d="M208 608l4.5 4.5l8.5 -9.5" fill="none" stroke="#9CC0FF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><text class="k" x="234" y="614" font-size="17" fill="#FFFFFF" font-weight="700">입력 흐름 분석</text><path d="M40 640l4.5 4.5l8.5 -9.5" fill="none" stroke="#9CC0FF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><text class="k" x="66" y="646" font-size="17" fill="#FFFFFF" font-weight="700">주인 확인 분석</text></g>
+  <text class="k" x="40" y="682" font-size="14.5" fill="#DCE9FD">코드, 규칙, 도구, 설정이 모두 같으면 꺼내 씁니다.</text>
+  <rect y="734" width="400" height="110" fill="#F5F7FA"/>
+  <text class="k" x="20" y="763" font-size="14.5" fill="#566270">흐름 분석 횟수</text>
+  <text class="k" x="20" y="795" font-size="24" fill="#191F28" font-weight="700">1번 <tspan fill="#566270" font-weight="400">→</tspan> <tspan fill="#1D65D1">0번</tspan></text>
+  <text class="k" x="196" y="763" font-size="14.5" fill="#566270">흐름 분석 결과</text><text class="k" x="196" y="795" font-size="22" fill="#191F28" font-weight="700">첫 점검과 같음</text>
+  <text class="k" x="20" y="825" font-size="14" fill="#566270">운영 서비스에서 같은 파일 3개를 한 번씩 점검</text>
+</svg>

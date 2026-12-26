@@ -195,7 +195,7 @@ GitHub에서 내일 공개할 저장소를 고릅니다.<br>
 <table>
   <tr><th align="left" nowrap>내 저장소 점검</th><td>사전에 승인된 계정으로 로그인하고, GitHub에서 점검할 저장소만 골라 연결합니다.</td></tr>
   <tr><th align="left" nowrap>읽는 코드</th><td>JavaScript, TypeScript, Python</td></tr>
-  <tr><th align="left" nowrap>함께 찾는 것</th><td>코드에 남은 키와 비밀번호, 취약점이 알려진 패키지(npm·pnpm·uv·Poetry 잠금 파일과 버전을 고정한 <code>requirements.txt</code>)</td></tr>
+  <tr><th align="left" nowrap>함께 찾는 것</th><td>코드에 남은 키와 비밀번호, 취약점이 알려진 패키지(npm·pnpm·&#8203;uv·Poetry 잠금 파일과 버전을 고정한 <code>requirements.txt</code>)</td></tr>
   <tr><th align="left" nowrap>한 번에</th><td>파일 2,000개, 100MB까지. 폴더를 골라 줄일 수 있습니다.</td></tr>
   <tr><th align="left" nowrap>맡긴 코드</th><td>설치하거나 실행하지 않고 읽기만 합니다. 점검이 끝나면 원본을 지우고, 찾은 줄과 점검 범위는 30일 동안 결과로 남깁니다.</td></tr>
   <tr><th align="left" nowrap>하지 않는 것</th><td>공격을 시도하거나 로그인한 뒤의 화면을 열지 않습니다. <code>.env</code>와 Git의 지난 기록도 읽지 않습니다.</td></tr>

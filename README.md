@@ -51,6 +51,12 @@ GitHub 저장소의 JavaScript·TypeScript·Python 코드를 읽고, 위험한 �
 
 <h1 align="center"> 🌙 공개하기 전에 이렇게 쓰세요.</h1>
 
+<p align="center">공개 전날 밤부터 공개하는 아침까지, 영상으로 확인해 보세요.</p>
+
+https://github.com/user-attachments/assets/e788b4c7-2958-4d1e-8c45-5390ef1279a0
+
+<br>
+
 <p align="center">내일 공개할 주문 서비스를 점검했다고 해 보겠습니다.<br>화면은 모두 로그인 없이 열어 보는 샘플입니다.</p>
 
 <br>

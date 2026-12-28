@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(max-width: 640px), (min-width: 768px) and (max-width: 900px)" srcset="assets/cover/cover-mobile.svg">
-    <img src="assets/cover/cover.svg" width="1280" alt="teum. 표지. 파란 면에 ‘당신이 만든 것의 위험을, 세상에 내놓기 전에 알게 됩니다.’라고 적혀 있습니다. 오른쪽에는 가운데가 한 번 꺾인 틈이 열려 있고, 어두운 안쪽으로 보이는 코드에서 ${email} 자리만 밝습니다.">
+    <img src="assets/cover/cover.svg" width="1280" alt="teum. 표지. 파란 면에 ‘당신이 만든 것의 위험을, 세상에 내놓기 전에.’라고 적혀 있습니다. 오른쪽에는 가운데가 한 번 꺾인 틈이 열려 있고, 어두운 안쪽으로 보이는 코드에서 ${email} 자리만 밝습니다.">
   </picture>
 </p>
 

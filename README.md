@@ -53,7 +53,7 @@ GitHub 저장소의 JavaScript·TypeScript·Python 코드를 읽고, 위험한 �
 
 <p align="center">공개 전날 밤부터 공개하는 아침까지, 영상으로 확인해 보세요.</p>
 
-https://github.com/user-attachments/assets/e788b4c7-2958-4d1e-8c45-5390ef1279a0
+https://github.com/user-attachments/assets/bd2a85ad-bdb4-4da7-8f53-2b24852c6db5
 
 <br>
 
